@@ -3,7 +3,7 @@
 DIST  ?= dist
 COVER ?= coverage.out
 GOLANGCI_VERSION ?= v2.14.0
-GORELEASER_VERSION ?= v2.18.0
+GORELEASER_VERSION ?= v2.20.7
 
 BINARY := san-conv
 MODULE := github.com/fjacquet/san-conv
